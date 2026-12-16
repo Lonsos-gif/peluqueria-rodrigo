@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peluquería Rodrigo Paris | Salón Unisex y Estética en Puente Alto</title>
+  <meta name="description" content="Peluquería Rodrigo Paris en Puente Alto (Av. Vicepresidente Bernardo Leighton 1236). Cortes unisex, barbería, uñas, balayage, alisados hialurónicos, depilación, cejas y pestañas. Agenda online o por WhatsApp.">
+  <meta name="theme-color" content="#141413">
+
+  <!-- Open Graph para compartir en WhatsApp, Instagram y Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Peluquería Rodrigo Paris | Salón Unisex & Estética">
+  <meta property="og:description" content="Cortes, barbería, coloración, uñas, alisados y estética en Puente Alto. Revisa precios y agenda directo.">
+  <meta property="og:url" content="https://peluqueriarodrigo.cl/">
+  <meta property="og:locale" content="es_CL">
+
+  <!-- Fuentes ligeras con fallback instantáneo para que nunca bloquee la carga -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Favicon SVG liviano (0 peticiones extra) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141413'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23C8A46B'%3ERP%3C/text%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- SEO Local (Schema.org HairSalon) para aparecer mejor en Google Puente Alto -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Peluquería Rodrigo Paris",
+    "description": "Salón unisex y centro de estética en Puente Alto: cortes, barbería, uñas, coloración, balayage, alisados, depilación, cejas y pestañas.",
+    "url": "https://peluqueriarodrigo.cl/",
+    "telephone": "+56995193996",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Vicepresidente Bernardo Leighton 1236",
+      "addressLocality": "Puente Alto",
+      "addressRegion": "Región Metropolitana",
+      "addressCountry": "CL"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "17:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:00",
+        "closes": "17:30"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#servicios" class="skip-link">Saltar a servicios y precios</a>
+
+  <!-- Barra de navegación fija y limpia -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Inicio Peluquería Rodrigo Paris">
+        <span class="brand-monogram" aria-hidden="true">RP</span>
+        <span class="brand-text">
+          <strong>Rodrigo Paris</strong>
+          <small>Salón Unisex &amp; Estética</small>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#servicios">Servicios y Precios</a>
+        <a href="#como-reservar">Cómo Reservar</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#como-reservar" class="btn btn-gold btn-sm">Reservar Hora</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" id="mobileMenu" aria-label="Menú móvil" hidden>
+      <a href="#servicios">Servicios y Precios</a>
+      <a href="#como-reservar">Cómo Reservar</a>
+      <a href="#trabajos">Trabajos e Instagram</a>
+      <a href="#ubicacion">Ubicación y Horarios</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PORTADA / HERO: Decisión rápida sin confusión desde el primer segundo -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill" id="statusPill" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="statusText">Puente Alto · Av. Bernardo Leighton 1236</span>
+          </div>
+
+          <h1>Peluquería <span class="text-gold">Rodrigo Paris</span></h1>
+          <p class="hero-lead">
+            Salón unisex y estudio de estética en Puente Alto. Cortes de precisión, barbería, uñas, coloración, alisados y cuidado facial con atención personalizada.
+          </p>
+
+          <div class="hero-cta-group">
+            <a id="heroBtnRodrigo" href="https://reserva.peluqueriarodrigo.cl/" target="_blank" rel="noopener" class="btn btn-gold btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>
+                <strong>Agendar con Rodrigo</strong>
+                <small>Cortes y Barbería (Online)</small>
+              </span>
+            </a>
+
+            <a id="heroBtnPaloma" href="#servicios" class="btn btn-outline-light btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>
+                <strong>Reservar con Paloma</strong>
+                <small>Uñas, Color, Alisados y Estética</small>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Av. Bernardo Leighton 1236, Puente Alto
+            </span>
+            <span>
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Mar–Vie 09:00–17:30 · Sáb 08:00–17:30
+            </span>
+          </div>
+        </div>
+
+        <!-- Tarjeta resumen lateral (ligera, elegante y clara) -->
+        <aside class="hero-card" aria-label="Resumen rápido de atención">
+          <p class="hero-card-kicker">Reserva sin rodeos</p>
+          <h2>¿Qué servicio buscas hoy?</h2>
+          <ul class="quick-routing">
+            <li>
+              <span class="qr-badge qr-rodrigo">Rodrigo</span>
+              <div>
+                <strong>Cortes Dama, Varón, Niño y Barba</strong>
+                <p>Elige día y hora directo en el calendario web.</p>
+              </div>
+            </li>
+            <li>
+              <span class="qr-badge qr-paloma">Paloma</span>
+              <div>
+                <strong>Uñas, Coloración, Alisados, Cejas, Pestañas y Depilación</strong>
+                <p>Coordinación directa por WhatsApp para evaluar tu estilo y tiempo.</p>
+              </div>
+            </li>
+          </ul>
+          <a href="#servicios" class="hero-card-link">Ver todos los precios y servicios →</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CARTA DE SERVICIOS Y PRECIOS CON RESERVA INTELIGENTE -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Carta de Servicios</p>
+          <h2>Precios claros, reserva en un toque</h2>
+          <p class="section-subtitle">
+            Selecciona una categoría o busca tu servicio. Cada botón te lleva automáticamente a la agenda de Rodrigo o al WhatsApp de Paloma con tu consulta lista.
+          </p>
+        </div>
+
+        <!-- Barra de búsqueda y pestañas -->
+        <div class="catalog-controls">
+          <div class="tabs-scroll" role="tablist" aria-label="Categorías de servicios" id="categoryTabs">
+            <!-- Generado dinámicamente desde datos.js -->
+          </div>
+
+          <div class="search-box">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="serviceSearch" placeholder="Buscar servicio (ej. balayage, barba, uñas...)" aria-label="Buscar servicio">
+          </div>
+        </div>
+
+        <!-- Contenedor de servicios -->
+        <div id="servicesContainer" class="services-container" aria-live="polite">
+          <!-- Generado dinámicamente desde datos.js -->
+        </div>
+
+        <p class="price-footnote">
+          * Los valores indicados como <strong>"Desde"</strong> varían según largo, abundancia del cabello o diseño solicitado. Puedes consultar sin compromiso antes de agendar.
+        </p>
+      </div>
+    </section>
+
+    <!-- QUIÉN TE ATIENDE / CÓMO RESERVAR -->
+    <section class="section section-tinted" id="como-reservar">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Atención Personalizada</p>
+          <h2>Dos especialistas, un mismo estándar de calidad</h2>
+          <p class="section-subtitle">
+            Para darte tiempos reales y evitar esperas, organizamos las horas según el tipo de servicio.
+          </p>
+        </div>
+
+        <div class="specialists-grid">
+          <article class="specialist-card">
+            <div class="specialist-top">
+              <span class="avatar avatar-dark" aria-hidden="true">R</span>
+              <div>
+                <span class="tag-pill">Agenda Online</span>
+                <h3>Rodrigo Paris</h3>
+                <p class="specialist-role">Peluquería Unisex &amp; Barbería</p>
+              </div>
+            </div>
+            <p class="specialist-desc">
+              Especialista en cortes de varón, dama y niño, diseño de barba y cuidado capilar. Reserva al instante viendo los bloques disponibles en el calendario.
+            </p>
+            <ul class="check-list">
+              <li>Cortes clásicos y actuales (Dama, Varón y Niño)</li>
+              <li>Perfilado de barba y combo Corte + Barba</li>
+              <li>Confirmación directa en línea</li>
+            </ul>
+            <div class="specialist-actions">
+              <a id="cardBtnRodrigo" href="https://reserva.peluqueriarodrigo.cl/" target="_blank" rel="noopener" class="btn btn-dark btn-block">
+                Ir al calendario de Rodrigo
+              </a>
+            </div>
+          </article>
+
+          <article class="specialist-card specialist-card-accent">
+            <div class="specialist-top">
+              <span class="avatar avatar-gold" aria-hidden="true">P</span>
+              <div>
+                <span class="tag-pill tag-gold">WhatsApp Directo</span>
+                <h3>Paloma</h3>
+                <p class="specialist-role">Uñas, Coloración, Alisados &amp; Estética</p>
+              </div>
+            </div>
+            <p class="specialist-desc">
+              Cada trabajo de color, uñas, alisado o estética requiere una evaluación personalizada para asignar el tiempo exacto. Escríbele directo por WhatsApp o llámala.
+            </p>
+            <ul class="check-list">
+              <li>Esmaltado permanente, Polygel, acrílicas, manicura y pedicura</li>
+              <li>Balayage, tinturas, mechas y alisados con ácido hialurónico</li>
+              <li>Cejas, pestañas, microblading, depilación y limpieza facial</li>
+            </ul>
+            <div class="specialist-actions specialist-actions-row">
+              <a id="cardBtnPalomaWa" href="#" target="_blank" rel="noopener" class="btn btn-gold">
+                WhatsApp Paloma
+              </a>
+              <a id="cardBtnPalomaCall" href="tel:+56995193996" class="btn btn-outline-dark">
+                Llamar
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRABAJOS E INSTAGRAM -->
+    <section class="section" id="trabajos">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="kicker">Portafolio &amp; Comunidad</p>
+            <h2>Nuestros trabajos recientes</h2>
+            <p class="section-subtitle">
+              Sigue nuestro día a día, cambios de look, diseños de uñas y promociones en Instagram.
+            </p>
+          </div>
+          <a id="igTopLink" href="https://www.instagram.com/" target="_blank" rel="noopener" class="btn btn-outline-dark">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Ver en Instagram
+          </a>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Generado dinámicamente desde datos.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN, HORARIOS Y MAPA BAJO DEMANDA -->
+    <section class="section section-dark" id="ubicacion">
+      <div class="container location-grid">
+        <div class="location-info">
+          <p class="kicker">Visítanos en Puente Alto</p>
+          <h2>Ubicación y horarios de atención</h2>
+          <p class="location-address">
+            <strong id="addressText">Av. Vicepresidente Bernardo Leighton 1236, Puente Alto</strong><br>
+            <span>Región Metropolitana, Chile</span>
+          </p>
+
+          <div class="hours-card">
+            <h3>Horarios</h3>
+            <dl class="hours-list" id="hoursList">
+              <!-- Generado dinámicamente desde datos.js -->
+            </dl>
+          </div>
+
+          <div class="location-buttons">
+            <a id="btnGoogleMaps" href="#" target="_blank" rel="noopener" class="btn btn-gold">
+              Abrir en Google Maps
+            </a>
+            <a id="btnWaze" href="#" target="_blank" rel="noopener" class="btn btn-outline-light">
+              Llegar con Waze
+            </a>
+            <a id="btnCallSalon" href="tel:+56995193996" class="btn btn-outline-light">
+              Llamar: +56 9 9519 3996
+            </a>
+          </div>
+        </div>
+
+        <!-- Mapa ligero bajo demanda: no ralentiza el celular al cargar la página -->
+        <div class="map-box" id="mapBox">
+          <div class="map-placeholder" id="mapPlaceholder">
+            <svg class="map-pin-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <h3>Av. Bernardo Leighton 1236</h3>
+            <p>Puente Alto, Región Metropolitana</p>
+            <button type="button" class="btn btn-gold" id="loadMapBtn">
+              Cargar mapa interactivo
+            </button>
+            <small>Se carga solo al hacer clic para ahorrar datos en tu celular.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Peluquería Rodrigo Paris</strong>
+        <p class="footer-copy">Salón Unisex &amp; Estética · Puente Alto</p>
+      </div>
+
+      <div class="footer-socials">
+        <a id="footerIg" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a id="footerFb" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a id="footerAgenda" href="https://reserva.peluqueriarodrigo.cl/" target="_blank" rel="noopener">Reservas Online</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear"></span> Peluquería Rodrigo Paris. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Barra fija inferior SOLO para celulares (acceso rápido con el pulgar) -->
+  <nav class="mobile-dock" aria-label="Accesos rápidos">
+    <a id="dockRodrigo" href="https://reserva.peluqueriarodrigo.cl/" target="_blank" rel="noopener" class="dock-item dock-primary">
+      <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span>Rodrigo</span>
+    </a>
+    <a id="dockPaloma" href="#" target="_blank" rel="noopener" class="dock-item">
+      <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>Paloma</span>
+    </a>
+    <a href="#servicios" class="dock-item">
+      <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+      <span>Precios</span>
+    </a>
+    <a href="#ubicacion" class="dock-item">
+      <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Llegar</span>
+    </a>
+  </nav>
+
+  <script src="datos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
